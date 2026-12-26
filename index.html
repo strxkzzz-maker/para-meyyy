@@ -408,7 +408,31 @@ p {
   .button-row {
     flex-wrap: wrap;
   }
+/* Ajustes del libro para celulares */
+.book {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: visible !important;
+}
 
+.page {
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    padding: 20px 15px !important;
+}
+
+.page p {
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    overflow-wrap: break-word;
+}
+
+.story-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+}
 }
 /* Adaptación para celulares */
 @media screen and (max-width: 600px) {
