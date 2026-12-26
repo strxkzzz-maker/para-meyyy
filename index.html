@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para Mey ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Great+Vibes&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 25px 12px;
+  display: grid;
+  place-items: center;
+  color: #563b3d;
+  font-family: 'Quicksand', sans-serif;
+  background:
+    radial-gradient(circle at 18% 20%, rgba(255,70,105,.35), transparent 22%),
+    radial-gradient(circle at 80% 65%, rgba(155,40,75,.28), transparent 25%),
+    linear-gradient(135deg, #080914, #180b19 55%, #080914);
+  overflow-x: hidden;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(2px 2px at 12% 18%, white, transparent),
+    radial-gradient(2px 2px at 32% 72%, #ff9eae, transparent),
+    radial-gradient(2px 2px at 58% 24%, white, transparent),
+    radial-gradient(2px 2px at 78% 15%, #ff758f, transparent),
+    radial-gradient(2px 2px at 88% 78%, white, transparent);
+  background-size: 270px 230px;
+  animation: twinkle 4s infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: .25; }
+  to { opacity: 1; }
+}
+
+.wrap {
+  width: min(920px, 100%);
+  position: relative;
+  z-index: 1;
+}
+
+.topline {
+  color: #f8dce0;
+  text-align: center;
+  letter-spacing: 4px;
+  font-size: 12px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+h1, h2, h3 {
+  font-family: 'Great Vibes', cursive;
+  color: #743e4b;
+  font-weight: 400;
+  text-align: center;
+}
+
+h1 { font-size: 52px; }
+
+h2 { font-size: 38px; }
+
+p {
+  font-family: 'DM Serif Display', serif;
+  font-size: 17px;
+  line-height: 1.7;
+  text-align: center;
+  color: #665457;
+}
+
+.heart {
+  color: #c94c62;
+  text-align: center;
+  font-size: 25px;
+  margin: 15px;
+}
+
+.book-area {
+  perspective: 1600px;
+}
+
+.book {
+  width: min(760px, 100%);
+  min-height: 420px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  filter: drop-shadow(0 24px 30px #0007);
+}
+
+.page {
+  min-height: 420px;
+  position: relative;
+  padding: 35px 30px;
+  background: linear-gradient(135deg, #fffdf8, #fff8f3);
+  border: 1px solid #ead8d5;
+  overflow: hidden;
+}
+
+.page.left {
+  border-radius: 9px 0 0 9px;
+}
+
+.page.right {
+  border-radius: 0 9px 9px 0;
+}
+
+.page::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 17px;
+  background: repeating-linear-gradient(
+    to bottom,
+    #c94c62 0 10px,
+    #fff0ed 10px 19px
+  );
+}
+
+.page-content {
+  position: relative;
+  z-index: 1;
+}
+
+.page h2 {
+  font-size: 35px;
+}
+
+.page p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.cover {
+  width: min(430px, 100%);
+  min-height: 490px;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 12px 12px 0 #e99ca8, 0 18px 35px #0008;
+}
+
+.cover .page-content {
+  padding-top: 20px;
+}
+
+.cover h1 {
+  margin-top: 30px;
+}
+
+.photo {
+  display: block;
+  width: min(100%, 210px);
+  height: 145px;
+  object-fit: contain;
+  margin: 18px auto;
+  padding: 6px;
+  background: white;
+  border: 1px solid #e6d4d0;
+  box-shadow: 0 4px 12px #65434a33;
+  transform: rotate(-1deg);
+}
+
+.cover .photo {
+  width: min(100%, 290px);
+  height: 165px;
+  object-fit: contain;
+}
+
+.btn {
+  border: 0;
+  border-radius: 30px;
+  padding: 11px 22px;
+  color: white;
+  background: linear-gradient(135deg, #bd405b, #e47789);
+  box-shadow: 0 4px 10px #a84d603d;
+  font: 700 13px 'Quicksand', sans-serif;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.center {
+  justify-content: center;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.page-number {
+  position: absolute;
+  bottom: 14px;
+  right: 20px;
+  color: #c6a5a5;
+  font-size: 11px;
+}
+
+.section {
+  background: linear-gradient(135deg, #fffdf8, #fff8f3);
+  border-radius: 12px;
+  padding: 30px 22px;
+  margin-top: 25px;
+  box-shadow: 0 15px 35px #0005;
+}
+
+.section h2 {
+  margin-top: 5px;
+}
+
+.counter {
+  text-align: center;
+  color: #bd405b;
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 2;
+  margin: 20px 0;
+}
+
+.counter span {
+  display: inline-block;
+  background: #f9e3e5;
+  border-radius: 10px;
+  padding: 8px 12px;
+  margin: 4px;
+  min-width: 65px;
+}
+
+.counter small {
+  display: block;
+  font-size: 11px;
+  color: #8b6269;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  padding: 5px;
+  background: white;
+  box-shadow: 0 3px 10px #65434a33;
+  border-radius: 4px;
+  transition: transform .3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.06) rotate(2deg);
+}
+
+.envelope {
+  width: 190px;
+  height: 125px;
+  margin: 30px auto;
+  position: relative;
+  background: #e99ca8;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: .4s;
+  box-shadow: 0 8px 20px #0002;
+}
+
+.envelope::before {
+  content: "♥️";
+  position: absolute;
+  color: #fff4f4;
+  font-size: 45px;
+  z-index: 2;
+}
+
+.envelope::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 95px solid transparent;
+  border-right: 95px solid transparent;
+  border-top: 75px solid #d77b8c;
+  transform-origin: top;
+  transition: transform .5s;
+}
+
+.envelope.open::after {
+  transform: rotateX(180deg);
+}
+
+.letter {
+  display: none;
+  background: #fff1ed;
+  padding: 22px;
+  border: 1px solid #e8c4c5;
+  border-radius: 8px;
+  animation: appear .7s ease;
+}
+
+.letter.show {
+  display: block;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.music-control {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  z-index: 10;
+}
+
+.ending {
+  color: #ffe6e9;
+  text-align: center;
+  margin-top: 24px;
+}
+
+.floating-heart {
+  position: fixed;
+  bottom: -30px;
+  color: #ff8fa3;
+  pointer-events: none;
+  animation: floatUp 6s linear forwards;
+  z-index: 0;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.final-message {
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.final-message h1 {
+  font-size: 55px;
+}
+
+@media(max-width:650px) {
+
+  .book {
+    display: block;
+  }
+
+  .page {
+    min-height: 440px;
+    border-radius: 9px !important;
+  }
+
+  .page.left {
+    display: none;
+  }
+
+  .cover {
+    min-height: 490px;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery img {
+    height: 130px;
+  }
+
+  h1 { font-size: 43px; }
+
+  .button-row {
+    flex-wrap: wrap;
+  }
+
+}
+/* Adaptación para celulares */
+@media screen and (max-width: 600px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .book {
+    width: 95%;
+    max-width: 100%;
+    margin: 10px auto;
+  }
+
+  .page {
+    width: 100%;
+    padding: 18px 14px;
+    box-sizing: border-box;
+  }
+
+  .photo {
+    max-width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: contain;
+  }
+
+  button, .btn {
+    max-width: 100%;
+    padding: 12px 18px;
+    font-size: 15px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+  }
+}
+</style>
+</head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<body>
+
+<audio id="music" loop>
+  <source src="musica.mpeg" type="audio/mpeg">
+</audio>
+
+<button class="btn music-control" onclick="toggleMusic()" id="musicButton">
+  🎵 Reproducir música
+</button>
+
+<main class="wrap">
+
+<div class="topline">
+  Una pequeña historia para ti ❤️
+</div>
+
+<!-- PORTADA -->
+
+<section id="coverView">
+
+<div class="page cover">
+
+<div class="page-content">
+
+<h1>Para Mey</h1>
+
+<p>
+He creado esta pequeña historia<br>
+para recordarte cuánto te amo...
+</p>
+
+<div class="heart">♥️</div>
+
+<img class="photo" src="imgg/foto-portada.jpg" alt="Nuestra fotografía">
+
+<div class="button-row center">
+<button class="btn" onclick="showStory(0)">
+Abrir nuestro libro →
+</button>
+</div>
+
+<p>Hecho especialmente para ti.</p>
+
+</div>
+</div>
+</section>
+
+
+<!-- HISTORIAS -->
+
+<section id="storyView" class="hidden">
+
+<div class="book">
+
+<article class="page left">
+
+<div class="page-content">
+
+<h2 id="storyTitle"></h2>
+
+<p id="storyText"></p>
+
+<div class="heart">♥️</div>
+
+<div class="button-row">
+
+<button class="btn" onclick="goBack()">← Anterior</button>
+
+<button class="btn" onclick="nextPage()">Siguiente →</button>
+
+</div>
+
+</div>
+
+<span class="page-number" id="leftNumber"></span>
+
+</article>
+
+
+<article class="page right">
+
+<div class="page-content">
+
+<img class="photo" id="storyPhoto" src="" alt="Un recuerdo nuestro">
+
+<p id="photoCaption"></p>
+
+<div class="button-row center">
+
+<button class="btn" onclick="nextPage()">Continuar →</button>
+
+</div>
+
+</div>
+
+<span class="page-number" id="rightNumber"></span>
+
+</article>
+
+</div>
+
+</section>
+
+
+<!-- CONTADOR -->
+
+<section class="section">
+
+<h2>El tiempo pasa rapido cuando estoy contigo ❤️</h2>
+
+<p>
+Desde aquel 8 de agosto de 2026,
+comenzamos a escribir nuestra historia.
+</p>
+
+<div class="counter" id="counter">
+Cargando...
+</div>
+
+</section>
+
+
+<!-- CARTA SECRETA -->
+
+<section class="section">
+
+<h2>Una carta para ti 💌</h2>
+
+<p>Hay algo que quiero decirte...</p>
+
+<div class="envelope" id="envelope" onclick="openLetter()"></div>
+
+<p>Toca el sobre para abrirlo.</p>
+
+<div class="letter" id="letter">
+
+<h2>Para ti, Mey ❤️</h2>
+
+<p>
+Quiero que sepas que eres una persona
+muy especial para mí.
+
+Agradezco cada momento que compartimos,
+cada sonrisa y cada recuerdo que hemos creado.
+
+No sé cuántas páginas tendrá nuestra historia, ni cuando es su final, quiza tu conozcas a alguien mas y te enamores siendo muy feliz. Aunque llegara a pasar eso yo nunca te dejare de ver con ojos de amor, porque como ya te lo dije una vez, eres la unica persona por la que he llegado a sentir tanto, por la que siempre encontre una razon para no rendirme aunque las cosas se dificultaras, la unica chica por la que he llorado, por la que le he pedido a Dios para que todo mejorara, y como no, con la que siempre habia soñado, por que si, aun sigo soñando contigo, todos los dias sin falta sueño contigo, suena tonto o como si estuviera mintiendo, pero es verdad por que cada dia apareces en mis sueños, una razon por la que yo me desvelo es por miedo, por que estoy seguro de que te volvere a ver ahi, y me da tanto miedo despertar por que volvere a mi realidad y darme cuenta que era un sueño nuevamente, hay veces que duermo llorando, el saber que ya no recibo esos buenos dias que me alegraban el dia y me daban ganas de vivirlo. No sabes cuanto desearia quedarme en esos sueños tan lindos, por que soy muy feliz. 
+De igual manera yo siempre esperare que falten muchos recuerdos por vivir juntos, y que aunque yo no tenga el superpoder de regresar el tiempo, que todo sea como el inicio porque siempre te esperare.
+
+Quiero seguir conociéndote, aprendiendo de ti
+y construyendo momentos bonitos a tu lado.
+
+Gracias por ser parte de mi vida.
+
+Te amo.
+</p>
+
+<h2>Con mucho cariño ❤️</h2>
+
+<p>De Angeleliascoronahermosillosonora</p>
+
+</div>
+
+</section>
+
+
+<!-- GALERÍA -->
+
+<section class="section">
+
+<h2>Nuestros recuerdos 📸</h2>
+
+<p>
+Cada fotografía guarda un momento
+que merece quedarse para siempre.
+</p>
+
+<div class="gallery">
+
+<img src="imgg/16.jpg" alt="Recuerdo 1">
+<img src="imgg/17.jpg" alt="Recuerdo 2">
+<img src="imgg/10.jpg" alt="Recuerdo 3">
+<img src="imgg/11.jpg" alt="Recuerdo 4">
+<img src="imgg/9.jpg" alt="Recuerdo 5">
+<img src="imgg/4.jpg" alt="Recuerdo 6">
+
+</div>
+
+</section>
+
+
+<!-- SORPRESA FINAL -->
+
+<section class="section">
+
+<div class="final-message">
+
+<h1>Una última sorpresa... 💗</h1>
+
+<p>
+Llegaste hasta el final de este pequeño libro,
+pero todavía tengo algo que decirte.
+</p>
+
+<button class="btn" onclick="showSurprise()">
+Descubrir sorpresa ❤️
+</button>
+
+<div id="surprise" class="hidden">
+
+<h1>Te Amo, Mey ❤️</h1>
+
+<p>
+Si pudiera guardar todos nuestros momentos
+en un solo lugar, aparte de mi corazon, elegiría este pequeño libro.
+
+Porque cada recuerdo contigo
+merece tener un espacio especial.
+
+Solo le pido a Diosito que un dia quieras regresar a mi lado, con toda esa emocion del comienzo, donde no importa si ya hayas sanado esas heridas del pasado, por que aunque regresaras con ellas, yo estaria para ti, para sanarlas poco a poco. 
+
+No prometo dejar de molestarte, ni dejar de seguir buscandote, porque aunque no lo parezca, siempre te busco en cualquier lado, te stalkeo, y todos los dias quisiera verte, perdon pero tienes a un "Loco enamorado" por ti, osea yo claramente.
+
+Y aunque estas páginas algún día terminen,
+quiero que nuestra historia siga creciendo.
+
+Gracias por estos cuatro meses y que aunque hubo un tiempo en el que no nos hablamos, yo siempre te extrañe y nunca te deje de amar.
+
+Con cariño,
+
+<br><br>
+
+<strong>Angeleliascoronahermosillosonora</strong>
+
+</p>
+
+<div class="heart">♥️ ♥️ ♥️</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<div class="ending" id="ending">
+Cada página guarda un pedacito de lo que siento por ti. ✨
+</div>
+
+</main>
+
+
+<script>
+
+// HISTORIAS DEL LIBRO: 6 PÁGINAS
+
+const stories = [
+
+{
+title: "Nuestro Comienzo ✨",
+text: "Ese dia aunque estuvieras molesta conmigo y yo estuviera lleno de nervios, yo tome el valor de llevarte flores y pedirte ser mi novia, flores que tenia pagadas como desde una semana antes por cierto jeje..",
+photo: "imgg/1.jpg",
+caption: "Un momento que siempre llevaré en mi corazón."
+},
+
+{
+title: "Mis Momentos Favoritos 🌷",
+text: "No necesito que todos los días sean perfectos. Me basta con compartirlos contigo y crear recuerdos que sean nuestros. Ese dia no paraba de llover, tu ibas tan linda, super arreglada y en tacones porDios, pero te veias hermosa. recuerdo que te cargue para llegar a la esperanza y... pasar un dia tan lindo que no voy a olvidar",
+photo: "imgg/2.jpg",
+caption: "Contigo, hasta los momentos sencillos se vuelven especiales."
+},
+
+{
+title: "Lo Que Admiro de Ti 💗",
+text: "Me encanta tu forma de ser, tu manera de hacerme feliz y esos pequeños detalles que quizá no notas, pero que significan muchísimo para mí y nunca los olvidare, porque aunque yo estuviera pasando un mal rato, tu me llenabas de amor y alegria.",
+photo: "imgg/3.jpg",
+caption: "Hay cosas que una fotografía no puede explicar."
+},
+
+{
+title: "Lo Que Deseo Contigo 🌙",
+text: "Quisiera seguir conociendote, crear muchisimos recuerdos mas y hacerte tan feliz, pero yo no se si tu desees lo mismo..",
+photo: "imgg/5.jpg",
+caption: "Ojalá este sea solo uno de muchísimos capítulos."
+},
+
+{
+title: "Tu Sonrisa ❤️",
+text: "Si hay algo que podría mirar una y otra vez, sería tu sonrisa. Tiene esa forma tan especial de hacer que un día normal se convierta en uno bonito. A mi me encantaba verte sonreir y alegre, me disculpo por aquellas veces en las que mis comportamientos apagaban tus ganas de sonreir",
+photo: "imgg/6.jpg",
+caption: "Una de mis cosas favoritas de ti."
+},
+
+{
+title: "Pequeños Detalles 🌸",
+text: "A veces son las cosas más pequeñas las que más significan: una mirada, una conversación, una risa inesperada o simplemente saber que estás ahí. Recuerdo que ese dia segun me moleste porque habia salido bien feo con el filtro de guapo y tu te estabas muriendo de la risa JAJAJA, en realidad yo nomas estaba haciendo drama y al final te enojaste tu, te vez tan linda enojada",
+photo: "imgg/14.jpg",
+caption: "Los pequeños momentos también se vuelven grandes recuerdos."
+}
+
+];
+
+let current = 0;
+
+
+// NAVEGACIÓN DEL LIBRO
+
+function showStory(index) {
+
+current = index;
+
+document.getElementById("coverView").classList.add("hidden");
+
+document.getElementById("storyView").classList.remove("hidden");
+
+renderStory();
+
+window.scrollTo({top: 0, behavior: "smooth"});
+
+}
+
+
+function renderStory() {
+
+const item = stories[current];
+
+document.getElementById("storyTitle").textContent = item.title;
+
+document.getElementById("storyText").textContent = item.text;
+
+document.getElementById("photoCaption").textContent = item.caption;
+
+document.getElementById("leftNumber").textContent = current * 2 + 1;
+
+document.getElementById("rightNumber").textContent = current * 2 + 2;
+
+const oldPhoto = document.getElementById("storyPhoto");
+
+const newPhoto = document.createElement("img");
+
+newPhoto.className = "photo";
+
+newPhoto.id = "storyPhoto";
+
+newPhoto.alt = "Un recuerdo nuestro";
+
+newPhoto.src = item.photo;
+
+newPhoto.onerror = function() {
+
+const placeholder = document.createElement("div");
+
+placeholder.className = "photo";
+
+placeholder.style.display = "grid";
+
+placeholder.style.placeItems = "center";
+
+placeholder.style.background = "#f5dfe0";
+
+placeholder.textContent = "Agrega " + item.photo;
+
+this.replaceWith(placeholder);
+
+};
+
+oldPhoto.replaceWith(newPhoto);
+
+}
+
+
+function nextPage() {
+
+if(current < stories.length - 1) {
+
+current++;
+
+renderStory();
+
+window.scrollTo({top: 0, behavior: "smooth"});
+
+} else {
+
+document.getElementById("storyView").classList.add("hidden");
+
+document.getElementById("coverView").classList.remove("hidden");
+
+document.getElementById("ending").textContent =
+"Fin... aunque nuestra historia sigue escribiéndose. ❤️";
+
+window.scrollTo({top: 0, behavior: "smooth"});
+
+}
+
+}
+
+
+function goBack() {
+
+if(current > 0) {
+
+current--;
+
+renderStory();
+
+window.scrollTo({top: 0, behavior: "smooth"});
+
+} else {
+
+document.getElementById("storyView").classList.add("hidden");
+
+document.getElementById("coverView").classList.remove("hidden");
+
+window.scrollTo({top: 0, behavior: "smooth"});
+
+}
+
+}
+
+
+// MÚSICA
+
+function toggleMusic() {
+
+const music = document.getElementById("music");
+
+const button = document.getElementById("musicButton");
+
+if(music.paused) {
+
+music.play().then(() => {
+
+button.textContent = "⏸ Pausar música";
+
+}).catch(() => {
+
+button.textContent = "🎵 Intenta reproducir";
+
+});
+
+} else {
+
+music.pause();
+
+button.textContent = "🎵 Reproducir música";
+
+}
+
+}
+
+
+// CARTA SECRETA
+
+function openLetter() {
+
+const envelope = document.getElementById("envelope");
+
+const letter = document.getElementById("letter");
+
+envelope.classList.toggle("open");
+
+letter.classList.toggle("show");
+
+}
+
+
+// CONTADOR AUTOMÁTICO
+
+function updateCounter() {
+
+const startDate = new Date(2026, 7, 8);
+
+const now = new Date();
+
+let difference = now - startDate;
+
+if(difference < 0) {
+
+document.getElementById("counter").textContent =
+"Nuestra historia está por comenzar ❤️";
+
+return;
+
+}
+
+const totalDays = Math.floor(difference / 86400000);
+
+let years = now.getFullYear() - startDate.getFullYear();
+
+let months = now.getMonth() - startDate.getMonth();
+
+let days = now.getDate() - startDate.getDate();
+
+if(days < 0) {
+
+months--;
+
+const previousMonth = new Date(
+now.getFullYear(),
+now.getMonth(),
+0
+);
+
+days += previousMonth.getDate();
+
+}
+
+if(months < 0) {
+
+years--;
+
+months += 12;
+
+}
+
+document.getElementById("counter").innerHTML =
+
+`<span>${years}<small>Años</small></span>
+<span>${months}<small>Meses</small></span>
+<span>${days}<small>Días</small></span>
+<br>
+${totalDays} días de historia ❤️`;
+
+}
+
+updateCounter();
+
+setInterval(updateCounter, 60000);
+
+
+// SORPRESA
+
+function showSurprise() {
+
+document.getElementById("surprise").classList.toggle("hidden");
+
+}
+
+
+// CORAZONES FLOTANTES
+
+function createHeart() {
+
+const heart = document.createElement("div");
+
+heart.className = "floating-heart";
+
+heart.textContent = Math.random() > .5 ? "♥️" : "♡";
+
+heart.style.left = Math.random() * 100 + "vw";
+
+heart.style.fontSize = (15 + Math.random() * 20) + "px";
+
+document.body.appendChild(heart);
+
+setTimeout(() => {
+
+heart.remove();
+
+}, 6000);
+
+}
+
+setInterval(createHeart, 1200);
+
+</script>
+
+</body>
+</html>
